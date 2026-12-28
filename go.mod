@@ -15,13 +15,13 @@ require (
 	github.com/XSAM/otelsql v0.44.0
 	github.com/go-faster/errors v0.8.0
 	github.com/go-faster/jx v1.2.0
-	github.com/go-srvc/mods/httpmod v1.24.0
-	github.com/go-srvc/mods/logmod v1.25.0
-	github.com/go-srvc/mods/metermod v1.25.0
-	github.com/go-srvc/mods/sigmod v1.23.0
-	github.com/go-srvc/mods/sqlxmod v1.25.0
-	github.com/go-srvc/mods/tracemod v1.25.0
-	github.com/go-srvc/srvc v1.18.0
+	github.com/go-srvc/mods/httpmod v1.25.0
+	github.com/go-srvc/mods/logmod v1.26.0
+	github.com/go-srvc/mods/metermod v1.26.0
+	github.com/go-srvc/mods/sigmod v1.24.0
+	github.com/go-srvc/mods/sqlxmod v1.26.0
+	github.com/go-srvc/mods/tracemod v1.26.0
+	github.com/go-srvc/srvc v1.18.1
 	github.com/go-tstr/golden v0.1.1
 	github.com/go-tstr/tstr v0.3.1
 	github.com/golang-migrate/migrate/v4 v4.20.1
@@ -360,7 +360,7 @@ require (
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	go.yaml.in/yaml/v4 v4.0.0 // indirect
 	golang.org/x/crypto v0.61.0 // indirect
-	golang.org/x/exp v0.0.0-20261214193729-c46b427933ef // indirect
+	golang.org/x/exp v0.0.0-20261218190411-d2ce13eaf1d9 // indirect
 	golang.org/x/exp/typeparams v0.0.0-20260811152304-ee035b5b010f // indirect
 	golang.org/x/mod v0.44.0 // indirect
 	golang.org/x/net v0.65.0 // indirect
