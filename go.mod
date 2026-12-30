@@ -26,7 +26,7 @@ require (
 	github.com/go-tstr/tstr v0.3.1
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/heppu/errgroup v1.0.0
-	github.com/jackc/pgx/v5 v5.14.0
+	github.com/jackc/pgx/v5 v5.14.1
 	github.com/jmoiron/sqlx v1.4.0
 	github.com/ogen-go/ogen v1.27.0
 	github.com/stretchr/testify v1.12.1
